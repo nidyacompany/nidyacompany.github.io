@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delayed Driver · Nidya Company</title>
+<meta name="description" content="Delayed Driver is an endless dodger seen from above: a night city, a toxic green sea and a haunted desert.">
+<meta property="og:title" content="Delayed Driver">
+<meta property="og:description" content="Dodge, drive, survive.">
+<meta property="og:image" content="https://nidyacompany.github.io/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:dark;--gold:#f7c412;--ink:#f4f6fa;--dim:#a7b0c0;--bg:#0a0e15}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:48px 24px;
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;text-align:center;overflow-x:hidden}
+.road{position:fixed;inset:0 auto 0 50%;width:min(560px,100vw);transform:translateX(-50%);background:linear-gradient(#111722,#0d121b);border-inline:3px solid #232c3b;z-index:-1}
+.road i{position:absolute;top:-80px;bottom:0;width:4px;background:repeating-linear-gradient(var(--gold) 0 34px,transparent 34px 80px);opacity:.26;-webkit-mask:linear-gradient(#000 4%,transparent 17%,transparent 88%,#000);mask:linear-gradient(#000 4%,transparent 17%,transparent 88%,#000)}
+.road i:nth-child(1){left:33.3%}.road i:nth-child(2){left:66.6%}
+@media (prefers-reduced-motion:no-preference){.road i{animation:git 2.4s linear infinite}@keyframes git{to{transform:translateY(80px)}}}
+main{max-width:470px}
+.icon{width:132px;height:132px;border-radius:30px;box-shadow:0 18px 50px #000a,0 0 0 1px #ffffff14;display:block;margin:0 auto 26px}
+h1{font-size:0}
+h1 span{display:block}
+h1 .a{font-size:26px;font-weight:600;letter-spacing:.42em;margin-right:-.42em}
+h1 .b{font-size:clamp(50px,15vw,68px);font-weight:900;font-style:italic;line-height:1.05;color:var(--gold);letter-spacing:-.01em}
+.tag{margin-top:12px;font-size:18px;font-weight:600}
+.txt{margin-top:14px;font-size:16px;color:var(--dim);text-wrap:pretty}
+nav{display:flex;flex-direction:column;gap:12px;margin-top:30px}
+nav a{display:block;padding:13px 18px;border-radius:14px;color:var(--ink);text-decoration:none;font-weight:600;background:#182130;border:1px solid #2a3547}
+nav a:hover{border-color:var(--gold)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+footer{margin-top:34px;font-size:14px;color:var(--dim)}
+footer a{color:inherit}
+html[lang=tr] [data-en],html[lang=en] [data-tr]{display:none}
+</style>
+</head>
+<body>
+<div class="road" aria-hidden="true"><i></i><i></i></div>
+<main>
+<img class="icon" src="icon.png" width="132" height="132" alt="">
+<h1><span class="a">DELAYED</span><span class="b">DRIVER</span></h1>
+<p class="tag"><span data-en>Dodge, drive, survive</span><span data-tr>Kaç, sür, hayatta kal</span></p>
+<p class="txt"><span data-en>An endless dodger seen from above. A night city, a toxic green sea and a haunted desert stand between you and home.</span><span data-tr>Kuş bakışı oynanan sonsuz bir kaçış oyunu. Eve giden yolda gece şehri, zehirli yeşil bir deniz ve lanetli bir çöl var.</span></p>
+<nav>
+<a href="https://sites.google.com/view/delayeddriver"><span data-en>Support</span><span data-tr>Destek</span></a>
+<a href="https://sites.google.com/view/delayeddriver/privacy"><span data-en>Privacy Policy</span><span data-tr>Gizlilik Politikası</span></a>
+</nav>
+<footer>Nidya Company · <a href="mailto:nidyacompany@gmail.com">nidyacompany@gmail.com</a></footer>
+</main>
+<script>document.documentElement.lang=/^tr/i.test(navigator.language||'')?'tr':'en'</script>
+</body>
+</html>
